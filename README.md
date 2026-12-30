@@ -1,9 +1,4 @@
-👋 Hi, I’m Hamed, I...  
-* 💻 am a Senior .NET Backend Developer.
-* 💡 specialize in .NET, Azure, and modern web technologies.
-* 🧱 design clean, scalable systems using Domain-Driven Design and cloud-native patterns.
-* 🚀 modernize legacy systems, build intuitive APIs & UIs, and contribute to DevOps automation.
-* 🤖 explore AI integration to enhance user and developer experiences.
+👋 Hi, I’m Hamed, Once a skilled programmer, now a skilled orchestrator of AI.
 
 ---
 
