@@ -1,4 +1,4 @@
-👋 Hi, I’m Hamed, Once a skilled programmer, now a skilled orchestrator of AI.
+👋 Hi, I’m Hamed, Once a skilled programmer, now a skilled orchestrator of AI agents!
 
 ---
 
